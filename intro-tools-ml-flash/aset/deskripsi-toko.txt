@@ -1,0 +1,42 @@
+=== NAMA APLIKASI (maks. 30 karakter) ===
+Intro Tools ML Flash
+
+=== DESKRIPSI SINGKAT (maks. 80 karakter) ===
+Ganti intro, background & backsound loading Mobile Legends. Pilih, pasang, main!
+
+=== DESKRIPSI LENGKAP (maks. 4000 karakter) ===
+Bosan dengan tampilan pembuka Mobile Legends yang itu-itu saja? Intro Tools ML Flash membantu kamu mengganti intro, background loading, dan backsound Mobile Legends di HP kamu dengan ratusan pilihan keren — cukup pilih, pasang, lalu main.
+
+⚡ FITUR UTAMA
+• Ratusan intro dalam 6 kategori: MLBB x Anime, TikTok, 4K, E-Sport, Game, dan Hero
+• Background loading — ganti gambar layar loading dengan pilihan terpopuler
+• Backsound — dengarkan dulu, lalu pasang musik loading favoritmu
+• Intro Full — putar intro kamu secara penuh, Mobile Legends loading di belakangnya
+• Ikon "Mobile Legends Flash" di layar utama — langsung main dengan intro sekali ketuk
+• Custom Intro — jadikan video dari galeri kamu sebagai intro
+• Backup ML — kembalikan intro & background asli kapan saja
+• Preview video sebelum memasang
+• Notifikasi intro terbaru, update otomatis setiap ada konten baru
+• Tampilan modern, ringan, dan mudah dipakai
+
+🛠 CARA PAKAI
+1. Pilih intro dari kategori atau Update Terbaru, tonton preview-nya.
+2. Beri izin Shizuku atau iAdb sekali saja (tersedia tutorial resmi + video di aplikasi).
+3. Tekan Pasang, tunggu selesai, lalu buka Mobile Legends.
+
+💡 CATATAN
+• Membutuhkan aplikasi Shizuku atau iAdb untuk memasang file ke Mobile Legends di Android 11 ke atas.
+• Di dalam game, intro tampil selama layar pembuka (sekitar 6 detik). Gunakan fitur Intro Full untuk menikmati intro secara penuh.
+• Aplikasi tidak mengubah akun atau data permainan kamu; hanya mengganti file tampilan (video/gambar/musik) di folder Mobile Legends pada HP kamu.
+
+Suka aplikasinya? Kasih bintang 5 dan share ke teman-temanmu! ⭐
+
+Kontak: introtoolsml@gmail.com
+
+Penafian: Mobile Legends: Bang Bang adalah merek dagang milik Moonton. Intro Tools ML Flash adalah aplikasi pihak ketiga yang tidak berafiliasi dengan, didukung, atau disponsori oleh Moonton.
+
+=== KATEGORI DISARANKAN ===
+Aplikasi → Alat (Tools)  atau  Personalisasi
+
+=== TAG / KATA KUNCI ===
+intro ml, intro mobile legends, background loading ml, backsound ml, splash ml
